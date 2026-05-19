@@ -1,0 +1,20 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"FontArial","order":5,"path":"fonts/FontArial/FontArial.yy",},
+    {"name":"FontCode","order":2,"path":"fonts/FontCode/FontCode.yy",},
+    {"name":"obj_code","order":1,"path":"objects/obj_code/obj_code.yy",},
+    {"name":"obj_disclamer","order":4,"path":"objects/obj_disclamer/obj_disclamer.yy",},
+    {"name":"obj_Smileycentral","order":13,"path":"objects/obj_Smileycentral/obj_Smileycentral.yy",},
+    {"name":"room_duck","order":7,"path":"objects/room_duck/room_duck.yy",},
+    {"name":"Duck","order":8,"path":"rooms/Duck/Duck.yy",},
+    {"name":"Bouncy","order":11,"path":"sounds/Bouncy/Bouncy.yy",},
+    {"name":"Hellyah","order":15,"path":"sounds/Hellyah/Hellyah.yy",},
+    {"name":"soundDuck","order":10,"path":"sounds/soundDuck/soundDuck.yy",},
+    {"name":"Tacobell","order":3,"path":"sounds/Tacobell/Tacobell.yy",},
+    {"name":"Whatthef","order":6,"path":"sounds/Whatthef/Whatthef.yy",},
+    {"name":"spr_cursor","order":14,"path":"sprites/spr_cursor/spr_cursor.yy",},
+    {"name":"spr_duck","order":9,"path":"sprites/spr_duck/spr_duck.yy",},
+    {"name":"spr_Smileycentral","order":12,"path":"sprites/spr_Smileycentral/spr_Smileycentral.yy",},
+  ],
+}

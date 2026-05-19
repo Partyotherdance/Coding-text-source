@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Hellyah",
+  "audioGroupId":{
+    "name":"Fuckinggroup",
+    "path":"audiogroups/Fuckinggroup",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":1,
+  "duration":2.1826758,
+  "exportDir":"lang",
+  "name":"Hellyah",
+  "parent":{
+    "name":"Coding&&Text",
+    "path":"Coding&&Text.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Hellyah.ogg",
+  "volume":1.0,
+}

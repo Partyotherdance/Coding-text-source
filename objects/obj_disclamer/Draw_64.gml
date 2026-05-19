@@ -1,0 +1,1 @@
+draw_text(x, y, "Made by partydance, code in github")
